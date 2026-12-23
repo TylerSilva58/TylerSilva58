@@ -1,6 +1,6 @@
 # Tyler Silva
 
-CS @ Oregon State University (Accelerated Master's Platform) · prior U.S. Army
+CS @ Oregon State University Honors College (Accelerated Master's Platform) · prior U.S. Army
 
 ## Research
 
